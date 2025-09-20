@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple 3D Performance Test</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="left-panel">
+        <div class="fps-display" id="fps">0</div>
+        <div class="info">Current FPS</div>
+        
+        <div class="chart-container">
+            <div class="chart" id="fps-chart"></div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-row">
+                <span class="stat-label">Min FPS:</span>
+                <span class="stat-value" id="min-fps">0</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Avg FPS:</span>
+                <span class="stat-value" id="avg-fps">0</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Max FPS:</span>
+                <span class="stat-value" id="max-fps">0</span>
+            </div>
+            <div class="stat-row">
+                <span class="stat-label">Objects:</span>
+                <span class="stat-value" id="object-count">0</span>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="button-container" id="normal-buttons">
+                <button id="reset-stats" class="danger">Reset Stats</button>
+                <button id="add-1">Add 1 Box</button>
+                <button id="add-10">Add 10 Boxes</button>
+                <button id="add-100">Add 100 Boxes</button>
+                <button id="add-1000">Add 1000 Boxes</button>
+                <button id="clear-all" class="danger">Clear All</button>
+            </div>
+            <div class="button-container hidden" id="crash-buttons">
+                <button id="double-objects" class="danger">x2</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="right-panel">
+        <div id="canvas-container"></div>
+        <div class="crash-test" id="crash-test">Crash Test: OFF</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
